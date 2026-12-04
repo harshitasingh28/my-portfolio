@@ -12,7 +12,7 @@ export default function SplashScreen({ onFinish }) {
         setMounted(false);
         onFinish();
       }, 900);
-    }, 2400);
+    }, 3500);
     return () => clearTimeout(exitTimer);
   }, []);
 
@@ -43,7 +43,7 @@ export default function SplashScreen({ onFinish }) {
       <div
         className="fixed inset-0 z-50 flex flex-col items-center justify-center"
         style={{
-          background: "#69818f",
+          background: "#8FD3F4",
           transform: exiting ? "translateY(-100%)" : "translateY(0)",
           transition: "transform 0.9s cubic-bezier(0.76, 0, 0.24, 1)",
         }}
@@ -53,9 +53,9 @@ export default function SplashScreen({ onFinish }) {
           onMouseEnter={() => setHovered(true)}
           onMouseLeave={() => setHovered(false)}
           style={{
-            color: hovered ? "#ffffff" : "#020202",
+            color: hovered ? "#ffffff" : "#0A2846",
             textShadow: hovered
-              ? "0 0 40px rgba(255,255,255,0.9)"
+              ? "0 0 40px rgba(10,40,70,0.6)"
               : "none",
           }}
         >

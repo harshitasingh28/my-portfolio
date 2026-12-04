@@ -3,7 +3,13 @@ import { useState, useEffect } from "react";
 export default function Hero() {
 
   // roles array — the typewriter will loop through these
-  const roles = ["Frontend Developer", "React Developer", "UI Designer"];
+  const roles = [
+    "Frontend Developer",
+    "Full Stack Developer",
+    "Software Developer",
+    "React Developer",
+    "UI Designer",
+  ];
 
   // typed = the text currently showing on screen
   const [typed, setTyped] = useState("");
@@ -45,8 +51,8 @@ export default function Hero() {
     <section
       id="home"
       className="flex items-end px-10 overflow-hidden"
-      style={{ background: "#698795", minHeight: "88vh" }}
-    > 
+      style={{ background: "#CBEAFB", minHeight: "88vh" }}
+    >
       {/* LEFT: Text content */}
       <div className="flex-1 pb-16 z-10">
 
@@ -54,7 +60,7 @@ export default function Hero() {
           style={{
             fontFamily: "Inter, sans-serif",
             fontSize: "1rem",
-            color: "rgba(255,255,255,0.85)",
+            color: "rgba(10,40,70,0.8)",
             marginBottom: "0.3rem",
           }}
         >
@@ -65,7 +71,7 @@ export default function Hero() {
           style={{
             fontFamily: "'Bebas Neue', sans-serif",
             fontSize: "clamp(2.5rem, 5vw, 4rem)",
-            color: "#fff",
+            color: "#0A2846",
             letterSpacing: "0.03em",
             lineHeight: 1,
             marginBottom: "0.2rem",
@@ -79,7 +85,7 @@ export default function Hero() {
           style={{
             fontFamily: "'Bebas Neue', sans-serif",
             fontSize: "clamp(1.5rem, 3vw, 2.5rem)",
-            color: "#111",
+            color: "#2B8FD0",
             letterSpacing: "0.03em",
             minHeight: "3rem",
             marginBottom: "1rem",
@@ -94,7 +100,7 @@ export default function Hero() {
               display: "inline-block",
               width: "3px",
               height: "2rem",
-              background: "#111",
+              background: "#2B8FD0",
               marginLeft: "4px",
               animation: "blink 0.8s step-start infinite",
             }}
@@ -105,7 +111,7 @@ export default function Hero() {
           style={{
             fontFamily: "Inter, sans-serif",
             fontSize: "0.85rem",
-            color: "rgba(255,255,255,0.75)",
+            color: "rgba(10,40,70,0.8)",
             lineHeight: 1.8,
             maxWidth: "380px",
             marginBottom: "2rem",
@@ -118,9 +124,12 @@ export default function Hero() {
 
         <div className="flex gap-4">
           <button
+            onClick={() =>
+                document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" })
+            }
             style={{
-              background: "#111",
-              color: "#fff",
+              background: "#FFB4A2",
+              color: "#0A2846",
               border: "none",
               padding: "0.7rem 1.8rem",
               fontSize: "0.85rem",
@@ -134,10 +143,13 @@ export default function Hero() {
           </button>
 
           <button
+            onClick={() =>
+              document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })
+            }
             style={{
               background: "transparent",
-              color: "#fff",
-              border: "2px solid #fff",
+              color: "#0A2846",
+              border: "2px solid #0A2846",
               padding: "0.7rem 1.8rem",
               fontSize: "0.85rem",
               fontFamily: "Inter, sans-serif",
@@ -153,19 +165,17 @@ export default function Hero() {
 
       {/* RIGHT: Your photo */}
       <div className="flex items-end justify-center" style={{ width: "380px" }}>
-        {/* Replace this div with your actual photo later! */}
         <img
-  src="/image.png"
-  alt="Harshita"
-  style={{
-    width: "380px",
-    height: "auto",
-    objectFit: "cover",
-    borderRadius: "12px 12px 0 0",
-    display: "block",
-  }}
-/>
-
+          src="/image.png"
+          alt="Harshita"
+          style={{
+            width: "380px",
+            height: "auto",
+            objectFit: "cover",
+            borderRadius: "12px 12px 0 0",
+            display: "block",
+          }}
+        />
       </div>
 
       {/* CSS for blinking cursor */}

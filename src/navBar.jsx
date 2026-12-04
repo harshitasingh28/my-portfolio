@@ -7,13 +7,13 @@ export default function Navbar() {
   return (
     <nav
       className="flex justify-between items-center px-10 py-4 sticky top-0 z-50"
-      style={{ background: "#698795" }}
+      style={{ background: "#EAF6FD", borderBottom: "1px solid rgba(10,40,70,0.08)" }}
     >
       <div
         style={{
           fontFamily: "'Bebas Neue', sans-serif",
           fontSize: "1.5rem",
-          color: "#fff",
+          color: "#0A2846",
           letterSpacing: "0.05em",
         }}
       >
@@ -28,7 +28,7 @@ export default function Navbar() {
               style={{
                 fontSize: "0.8rem",
                 fontFamily: "Inter, sans-serif",
-                color: activeLink === link ? "#fff" : "rgba(255,255,255,0.55)",
+                color: activeLink === link ? "#0A2846" : "rgba(10,40,70,0.55)",
                 textDecoration: "none",
                 fontWeight: activeLink === link ? "600" : "400",
                 transition: "color 0.2s",
@@ -50,9 +50,16 @@ export default function Navbar() {
       </ul>
 
       <button
+        onClick={() => {
+            setActiveLink("Contact");
+            const section = document.getElementById("contact");
+            if (section) {
+                 section.scrollIntoView({ behavior: "smooth" });
+            }
+            }}
         style={{
-          background: "#68767b",
-          color: "#fff",
+          background: "#FFB4A2",
+          color: "#0A2846",
           border: "none",
           padding: "0.45rem 1.3rem",
           fontSize: "0.8rem",

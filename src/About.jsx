@@ -25,7 +25,7 @@ export default function About() {
       {/* TOP SECTION — Red background */}
       <section
         style={{
-          background: "#e8000d",
+          background: "#8fd3f4",
           padding: "5rem 4rem 5rem",
           display: "flex",
           alignItems: "center",
@@ -104,7 +104,7 @@ export default function About() {
             transition: "all 0.8s ease 0.2s",
           }}
         >
-          <p style={{ fontSize: "0.7rem", fontWeight: 700, letterSpacing: "0.25em", textTransform: "uppercase", color: "rgba(255,255,255,0.6)", marginBottom: "0.8rem" }}>
+          <p style={{ fontSize: "0.7rem", fontWeight: 700, letterSpacing: "0.25em", textTransform: "uppercase", color: "rgba(10,40,70,0.65)", marginBottom: "0.8rem" }}>
             About Me
           </p>
 
@@ -113,7 +113,7 @@ export default function About() {
               fontFamily: "'Bebas Neue', sans-serif",
               fontSize: "clamp(2rem, 4vw, 2.8rem)",
               lineHeight: 1.05,
-              color: "#fff",
+              color: "#0a2846",
               marginBottom: "1rem",
               letterSpacing: "0.02em",
             }}
@@ -122,7 +122,7 @@ export default function About() {
             <span style={{ color: "#111" }}>Harshita Singh</span>
           </h2>
 
-          <p style={{ fontSize: "0.82rem", color: "rgba(255,255,255,0.8)", lineHeight: 1.9, marginBottom: "1.5rem", maxWidth: "380px" }}>
+          <p style={{ fontSize: "0.82rem", color: "rgba(10,40,70,0.85)", lineHeight: 1.9, marginBottom: "1.5rem", maxWidth: "380px" }}>
             I am a passionate Frontend Developer based in India,
             dedicated to crafting clean, functional, and highly
             scalable web applications using React, Tailwind CSS
@@ -140,7 +140,7 @@ export default function About() {
                 }}
               >
                 <div style={{ fontFamily: "'Bebas Neue', sans-serif", fontSize: "2rem", color: "#111", lineHeight: 1 }}>{stat.num}</div>
-                <div style={{ fontSize: "0.62rem", color: "rgba(255,255,255,0.6)", letterSpacing: "0.08em", textTransform: "uppercase", marginTop: "2px" }}>{stat.label}</div>
+                <div style={{ fontSize: "0.62rem", color: "rgba(10,40,70,0.7)", letterSpacing: "0.08em", textTransform: "uppercase", marginTop: "2px" }}>{stat.label}</div>
               </div>
             ))}
           </div>
@@ -164,7 +164,7 @@ export default function About() {
       </section>
 
       {/* Wave divider — red to white */}
-      <div style={{ background: "#e8000d", lineHeight: 0 }}>
+      <div style={{ background: "#8fd3f4", lineHeight: 0 }}>
         <svg viewBox="0 0 1200 80" preserveAspectRatio="none" style={{ display: "block", width: "100%", height: "60px" }}>
           <path d="M0,40 C300,80 900,0 1200,40 L1200,80 L0,80 Z" fill="#ffffff" />
         </svg>
@@ -200,7 +200,7 @@ export default function About() {
             }}
           >
             Let me show you how I bring your{" "}
-            <span style={{ color: "#e8000d" }}>ideas to life.</span>
+            <span style={{ color: "#2b8fd0" }}>ideas to life.</span>
           </h2>
           <p style={{ fontSize: "0.82rem", color: "#888", lineHeight: 1.8, maxWidth: "400px" }}>
             I follow a structured, creative, and highly technical
