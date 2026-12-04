@@ -4,7 +4,7 @@ import Navbar from "./navBar";
 import Hero from "./hero";
 import About from "./About";
 import Skills from "./skills";
-import Projects from "./Projects";
+import Projects from "./projects";
 import Contact from "./Contact";
 
 function App() {
